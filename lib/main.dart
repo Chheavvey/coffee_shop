@@ -11,12 +11,9 @@ class CoffeeApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
-      title: 'Coffee Shop',
+      title: 'CupJoy',
       debugShowCheckedModeBanner: false,
-      theme: ThemeData(
-        colorScheme: ColorScheme.fromSeed(seedColor: Colors.brown),
-        useMaterial3: true,
-      ),
+      theme: ThemeData(fontFamily: 'Arial', useMaterial3: true),
       home: const SplashScreen(),
     );
   }

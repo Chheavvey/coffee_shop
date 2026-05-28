@@ -6,19 +6,19 @@ class HomePage extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      backgroundColor: const Color(0xFFFFF8E1),
+      backgroundColor: const Color(0xFFF9EFD9),
       appBar: AppBar(
-        backgroundColor: const Color(0xFF4E342E),
-        title: const Text("Coffee Shop", style: TextStyle(color: Colors.white)),
+        backgroundColor: const Color(0xFF7B452A),
+        title: const Text('CupJoy', style: TextStyle(color: Colors.white)),
         centerTitle: true,
       ),
       body: const Center(
         child: Text(
-          "Welcome to Coffee Shop!",
+          'Welcome to CupJoy!',
           style: TextStyle(
+            color: Color(0xFF5A3426),
             fontSize: 24,
             fontWeight: FontWeight.bold,
-            color: Color(0xFF4E342E),
           ),
         ),
       ),
