@@ -1,7 +1,13 @@
+import org.gradle.api.file.Directory
+import org.gradle.api.tasks.Delete
+
 allprojects {
     repositories {
         google()
         mavenCentral()
+        maven {
+            url = uri("https://storage.googleapis.com/download.flutter.io")
+        }
     }
 }
 
