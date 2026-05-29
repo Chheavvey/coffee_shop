@@ -77,7 +77,7 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
                       children: [
                         Image.asset(item.imagePath, fit: BoxFit.cover),
 
-                        Container(color: Colors.black.withOpacity(0.45)),
+                        Container(color: Colors.black.withValues(alpha: 0.45)),
 
                         Padding(
                           padding: const EdgeInsets.fromLTRB(18, 0, 18, 28),

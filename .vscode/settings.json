@@ -1,4 +1,12 @@
 {
     "java.configuration.updateBuildConfiguration": "interactive",
-    "cmake.sourceDirectory": "C:/Users/Chheav KH/Desktop/Flutter App/coffee_app/windows/flutter"
+    "cmake.sourceDirectory": "c:/Users/Chheav KH/Desktop/Coffee app/coffee_shop/windows",
+    "C_Cpp.files.exclude": {
+        "**/linux/**": true,
+        "**/macos/**": true
+    },
+    "files.exclude": {
+        "**/linux": true,
+        "**/macos": true
+    }
 }

@@ -1,7 +1,6 @@
-// import 'package:coffee_app/screens/home_page.dart';
+import 'package:coffee_app/screens/home_page2.dart';
+import 'package:coffee_app/screens/splash_screen.dart';
 import 'package:flutter/material.dart';
-import 'screens/splash_screen.dart';
-// import 'screens/screen.dart';
 
 void main() {
   runApp(const CoffeeApp());
@@ -16,7 +15,7 @@ class CoffeeApp extends StatelessWidget {
       title: 'CupJoy',
       debugShowCheckedModeBanner: false,
       theme: ThemeData(fontFamily: 'Arial', useMaterial3: true),
-      home: const SplashScreen(),
+      home: const HomePage2(),
     );
   }
 }
